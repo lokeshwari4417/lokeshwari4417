@@ -1,4 +1,4 @@
-# Hi, I'm Lokeshwari T. 👋
+# Hi, I'm Lokeshwari T 👋
 
 ### Aspiring Software Engineer | AI & Machine Learning Enthusiast
 
