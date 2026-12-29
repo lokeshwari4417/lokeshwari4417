@@ -1,5 +1,4 @@
 # Hi, I'm Lokeshwari T 👋
-
 ### Aspiring Software Engineer | AI & Machine Learning Enthusiast
 
 I'm a third-year B.E. Computer Science and Engineering student at **Agni College of Technology, Chennai**. I'm passionate about software development, artificial intelligence, machine learning, cloud technologies, and solving real-world problems through technology.
